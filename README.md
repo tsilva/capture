@@ -6,6 +6,13 @@
   <!-- repo-tagline:end -->
 </p>
 
+<p align="center">
+  <a href="https://github.com/tsilva/capture/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/tsilva/capture/ci.yml?branch=main&amp;label=CI" alt="CI workflow status on main" /></a>
+  <a href="https://github.com/tsilva/capture/releases/latest"><img src="https://img.shields.io/github/v/release/tsilva/capture?label=Release" alt="Latest GitHub release" /></a>
+  <a href="https://github.com/tsilva/capture/blob/main/pyproject.toml"><img src="https://img.shields.io/badge/Python-%E2%89%A53.10-blue" alt="Python 3.10 or newer" /></a>
+  <a href="https://github.com/tsilva/capture/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="MIT license" /></a>
+</p>
+
 Capture sends a short thought to a named Gmail destination. The message becomes both the subject and body. On macOS, the Alfred workflow can also append text to Markdown notes.
 
 ## Connect Gmail
