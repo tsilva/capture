@@ -33,11 +33,11 @@ jobs:
         uses: tsilva/.github/.github/actions/check-version@12835a045cc6dbaecb928e9d318f076fdc236a20
         with:
           check-remote-tag: "true"
-      - name: Setup uv
+      - uses: tsilva/.github/.github/actions/setup-python-uv@e71116ed5867caa6f424a642af8f25838f486767
         if: steps.check-version.outputs.tag_exists == 'false'
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
-          cache: true
+          uv-only: "true"
+          enable-cache: "auto"
       - name: Validate source
         if: steps.check-version.outputs.tag_exists == 'false'
         run: |
