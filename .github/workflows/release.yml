@@ -33,7 +33,7 @@ jobs:
         uses: tsilva/.github/.github/actions/check-version@12835a045cc6dbaecb928e9d318f076fdc236a20
         with:
           check-remote-tag: "true"
-      - uses: tsilva/.github/.github/actions/setup-python-uv@e71116ed5867caa6f424a642af8f25838f486767
+      - uses: tsilva/.github/.github/actions/setup-python-uv@76f0f5a41cc6ecb8dc37e4764c9b92b722a55502
         if: steps.check-version.outputs.tag_exists == 'false'
         with:
           uv-only: "true"
