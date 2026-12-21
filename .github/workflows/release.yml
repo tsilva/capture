@@ -30,7 +30,7 @@ jobs:
           python-version: "3.12"
       - name: Check version
         id: check-version
-        uses: tsilva/.github/.github/actions/check-version@12835a045cc6dbaecb928e9d318f076fdc236a20
+        uses: tsilva/.github/.github/actions/check-version@0fe5660cbfb9aa3b9f701ea30fbdc08b6e043416
         with:
           check-remote-tag: "true"
       - uses: tsilva/.github/.github/actions/setup-python-uv@e71116ed5867caa6f424a642af8f25838f486767
